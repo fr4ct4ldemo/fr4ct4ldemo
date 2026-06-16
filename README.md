@@ -21,7 +21,7 @@
 - 🌐 I love building **web dashboards** to control bots without commands
 - 🔨 Most of my work is in **JavaScript** and **Python**
 - 📦 All my bots use **SQLite** — no external database server needed
-- 🚀 Currently working on **Warden** — a full security & moderation suite
+- 🚀 Finished working on **Balius** — a full security & moderation suite
 
 ---
 
