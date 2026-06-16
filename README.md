@@ -27,19 +27,16 @@
 
 ## 🚀 Projects
 
-### 🛡️ [Warden Security](https://github.com/fr4ct4ldemo/Warden-Security)
+### 🛡️ [Balius](https://github.com/fr4ct4ldemo/Balius-Security)
 > A powerful Discord moderation & security bot with a full web dashboard
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat&logo=discord&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![discord.js](https://img.shields.io/badge/discord.js-5865F2?style=flat&logo=discord&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 
 - 🛡️ Anti-nuke, anti-raid, anti-phishing, automod suite
 - ✅ Button-based verification system
 - 📋 Full moderation logging with audit trail
-- 🏆 XP rank cards & leaderboard
 - 🌐 Web dashboard with Discord OAuth2
-- ⚡ **250+ slash commands** across 5 categories
+- ⚡ **148 commands** across 5 categories (slash + prefix)
 
 ---
 
